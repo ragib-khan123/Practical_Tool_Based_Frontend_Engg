@@ -1,0 +1,4 @@
+The HTML file structures the form with clearly labeled inputs for name, email, and password.
+The CSS file utilizes Flexbox to center the form and applies a modern "glassmorphism" aesthetic with smooth hover animations.
+Finally, the JavaScript attaches an event listener that intercepts the form submission to prevent a page reload, checks if any
+inputs are blank (triggering an error alert if so), and displays a success alert when all fields are properly filled.

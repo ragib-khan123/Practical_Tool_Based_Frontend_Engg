@@ -1,0 +1,5 @@
+The HTML file structures the interface with a central card holding a text box and a button.
+The CSS styles the layout, adding smooth slide-in animations and hover effects to make the interface
+feel modern and responsive. The JavaScript listens for button clicks to check the text box's current display
+property—dynamically toggling it between none (hidden) and block (visible) while simultaneously updating the
+button's text to match the current state.
